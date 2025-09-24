@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="retrytask-starter" />
+        <module name="retrytask-launcher" />
+        <module name="retrytask-strategy" />
+        <module name="retrytask-scheduler-xxl" />
+        <module name="retrytask-notify-api" />
+        <module name="retrytask-scheduler-async" />
+        <module name="retrytask-infra-mysql" />
+        <module name="retrytask-notify-mq" />
+        <module name="retrytask-notify-sms" />
+        <module name="retrytask-facade" />
+        <module name="retrytask-notify-webhook" />
+        <module name="retrytask-scheduler-quartz" />
+        <module name="retrytask-scheduler-api" />
+        <module name="retrytask-infra-api" />
+        <module name="retrytask-test" />
+        <module name="retrytask-core" />
+        <module name="retrytask-notify-email" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="retrytask-example" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

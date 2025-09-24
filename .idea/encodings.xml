@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding" defaultCharsetForPropertiesFiles="UTF-8">
+    <file url="file://$PROJECT_DIR$/retrytask-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-example/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-example/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-facade/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-facade/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-infra/retrytask-infra-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-infra/retrytask-infra-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-infra/retrytask-infra-mysql/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-infra/retrytask-infra-mysql/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-infra/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-infra/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-launcher/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-launcher/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/retrytask-notify-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/retrytask-notify-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/retrytask-notify-email/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/retrytask-notify-email/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/retrytask-notify-mq/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/retrytask-notify-mq/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/retrytask-notify-sms/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/retrytask-notify-sms/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/retrytask-notify-webhook/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/retrytask-notify-webhook/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-notify/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-scheduler/retrytask-scheduler-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-scheduler/retrytask-scheduler-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-scheduler/retrytask-scheduler-async/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-scheduler/retrytask-scheduler-async/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-scheduler/retrytask-scheduler-quartz/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-scheduler/retrytask-scheduler-quartz/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-scheduler/retrytask-scheduler-xxl/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-scheduler/retrytask-scheduler-xxl/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-scheduler/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-scheduler/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-strategy/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-strategy/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-test/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retrytask-test/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

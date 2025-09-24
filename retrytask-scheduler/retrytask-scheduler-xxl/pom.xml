@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.loadup.retrytask</groupId>
+        <artifactId>retrytask-scheduler</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>retrytask-scheduler-xxl</artifactId>
+
+    <name>retrytask-scheduler-xxl</name>
+    <description>Retry Task Scheduler with XXL-Job</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.loadup.retrytask</groupId>
+            <artifactId>retrytask-scheduler-api</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.xuxueli</groupId>
+            <artifactId>xxl-job-core</artifactId>
+            <version>2.4.0</version> <!-- Replace with the desired version -->
+        </dependency>
+    </dependencies>
+
+</project>
