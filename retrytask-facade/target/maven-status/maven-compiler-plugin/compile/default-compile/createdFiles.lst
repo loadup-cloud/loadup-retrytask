@@ -1,5 +1,0 @@
-com/loadup/retrytask/facade/RetryTaskFacade.class
-com/loadup/retrytask/facade/request/RetryTaskRegisterRequest.class
-com/loadup/retrytask/facade/model/RetryTaskStatus.class
-com/loadup/retrytask/facade/model/Priority.class
-com/loadup/retrytask/facade/model/RetryTask.class

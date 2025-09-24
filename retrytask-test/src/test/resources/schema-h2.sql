@@ -11,5 +11,5 @@ CREATE TABLE retry_task (
     create_time datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
     update_time datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (id),
-    CONSTRAINT uk_biz_type_biz_id UNIQUE (biz_type, biz_id)
+    UNIQUE (biz_type, biz_id)
 );

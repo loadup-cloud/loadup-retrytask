@@ -1,4 +1,0 @@
-com/loadup/retrytask/strategy/FixedRetryStrategy.class
-com/loadup/retrytask/strategy/RetryStrategyRegistry.class
-com/loadup/retrytask/strategy/ExponentialBackoffRetryStrategy.class
-com/loadup/retrytask/strategy/RetryStrategy.class
