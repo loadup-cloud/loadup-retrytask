@@ -1,5 +1,6 @@
 package com.github.loadup.retrytask.test.integration;
 
+import com.github.loadup.retrytask.facade.model.Priority;
 import com.github.loadup.retrytask.facade.model.RetryTaskStatus;
 import com.github.loadup.retrytask.facade.RetryTaskFacade;
 import com.github.loadup.retrytask.facade.model.RetryTask;
@@ -88,7 +89,7 @@ class RetryTaskIntegrationTest extends BaseTest {
         RetryTaskRegisterRequest request = new RetryTaskRegisterRequest();
         request.setBizType("ORDER");
         request.setBizId(bizId);
-        request.setPriority(bizId);
+        request.setPriority(Priority.HIGH);
         return request;
     }
 }
