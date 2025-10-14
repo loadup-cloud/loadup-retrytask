@@ -1,6 +1,6 @@
-package com.loadup.retrytask.notify;
+package com.github.loadup.retrytask.notify;
 
-import com.loadup.retrytask.facade.model.RetryTask;
+import com.github.loadup.retrytask.facade.model.RetryTask;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Component;

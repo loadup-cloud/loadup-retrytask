@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>com.loadup.retrytask</groupId>
+        <groupId>com.github.loadup.retrytask</groupId>
         <artifactId>loadup-retrytask</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
@@ -17,7 +17,7 @@
     <dependencies>
         <!-- Only include available facade dependency -->
         <dependency>
-            <groupId>com.loadup.retrytask</groupId>
+            <groupId>com.github.loadup.retrytask</groupId>
             <artifactId>retrytask-facade</artifactId>
         </dependency>
 
@@ -48,17 +48,6 @@
             <scope>test</scope>
         </dependency>
 
-        <!-- Testcontainers for integration tests -->
-        <dependency>
-            <groupId>org.testcontainers</groupId>
-            <artifactId>junit-jupiter</artifactId>
-            <scope>test</scope>
-        </dependency>
-        <dependency>
-            <groupId>org.testcontainers</groupId>
-            <artifactId>mysql</artifactId>
-            <scope>test</scope>
-        </dependency>
 
         <!-- H2 Database for testing -->
         <dependency>
@@ -76,27 +65,27 @@
             <artifactId>hibernate-validator</artifactId>
         </dependency>
         <dependency>
-            <groupId>com.loadup.retrytask</groupId>
+            <groupId>com.github.loadup.retrytask</groupId>
             <artifactId>retrytask-strategy</artifactId>
         </dependency>
         <dependency>
-            <groupId>com.loadup.retrytask</groupId>
+            <groupId>com.github.loadup.retrytask</groupId>
             <artifactId>retrytask-core</artifactId>
         </dependency>
         <dependency>
-            <groupId>com.loadup.retrytask</groupId>
+            <groupId>com.github.loadup.retrytask</groupId>
             <artifactId>retrytask-infra-mysql</artifactId>
         </dependency>
         <dependency>
-            <groupId>com.loadup.retrytask</groupId>
+            <groupId>com.github.loadup.retrytask</groupId>
             <artifactId>retrytask-notify-email</artifactId>
         </dependency>
         <dependency>
-            <groupId>com.loadup.retrytask</groupId>
+            <groupId>com.github.loadup.retrytask</groupId>
             <artifactId>retrytask-starter</artifactId>
         </dependency>
         <dependency>
-            <groupId>com.loadup.retrytask</groupId>
+            <groupId>com.github.loadup.retrytask</groupId>
             <artifactId>retrytask-starter</artifactId>
         </dependency>
     </dependencies>

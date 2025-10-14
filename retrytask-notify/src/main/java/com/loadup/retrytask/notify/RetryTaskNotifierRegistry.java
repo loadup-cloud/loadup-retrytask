@@ -1,4 +1,4 @@
-package com.loadup.retrytask.notify;
+package com.github.loadup.retrytask.notify;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;

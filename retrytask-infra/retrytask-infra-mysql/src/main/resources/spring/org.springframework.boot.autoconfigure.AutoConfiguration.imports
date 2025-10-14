@@ -1,1 +1,1 @@
-com.loadup.retrytask.infra.mysql.config.RetryTaskInfraMysqlConfiguration
+config.mysql.infra.retrytask.com.github.loadup.RetryTaskInfraMysqlConfiguration
